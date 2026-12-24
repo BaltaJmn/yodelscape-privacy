@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yodelscape.baltajmn.dev/sitemap.xml

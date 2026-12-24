@@ -1,0 +1,16 @@
+/* Yodelscape: gouache alpine dawn, peach to violet, snow. */
+:root { --violet: #5a3f86; --plum: #9b6795; --rose: #e2929c; --peach: #ffd3a6; --night: #322850; --snow: #fdfbf7 }
+* { box-sizing: border-box }
+body { margin: 0; background: var(--night); color: var(--snow); font: 600 19px/1.55 "Gill Sans", "Gill Sans MT", "Lato", system-ui, sans-serif }
+a { color: var(--peach) }
+nav { display: flex; gap: 1.3rem; align-items: center; flex-wrap: wrap; padding: .9rem 1.2rem; background: var(--violet) }
+nav a { color: var(--snow); text-decoration: none } nav a:first-child { margin-right: auto; display: flex; align-items: center; gap: .6rem; font-size: 1.4rem; font-weight: 800 } nav img { width: 36px }
+.sky { background: linear-gradient(var(--violet), var(--plum) 40%, var(--rose) 70%, var(--peach)); text-align: center; padding-top: 2.6rem }
+.sky h1 { margin: 0 1rem .4rem } .sky p { margin: 0 auto; padding: 0 1.2rem; max-width: 34rem; text-shadow: 0 1px 8px rgba(50,40,80,.35) }
+.sky svg { display: block; width: 100%; height: auto; margin-top: 1rem }
+h1 { font-size: clamp(2.4rem, 8vw, 4.6rem); line-height: 1.02; font-weight: 900; text-wrap: balance }
+h2 { font-size: 1.55rem; font-weight: 800; margin: 2.2rem 0 .4rem; line-height: 1.2 }
+main { max-width: 56rem; margin: 0 auto; padding: 1.6rem 1.2rem 3rem } main p { max-width: 42rem; margin: 0 0 1rem }
+.shapes { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 1.2rem 0 } .shapes img { width: 100%; height: auto; display: block; border-radius: 18px }
+.note { background: var(--snow); color: var(--night); border-radius: 18px; padding: 1.1rem 1.4rem; margin-top: 2rem } .note a { color: var(--violet) }
+footer { padding: 1.4rem 1.2rem 2.4rem; text-align: center; font-size: 1rem; opacity: .85 }
