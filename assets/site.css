@@ -3,8 +3,8 @@
 * { box-sizing: border-box }
 body { margin: 0; background: var(--night); color: var(--snow); font: 600 19px/1.55 "Gill Sans", "Gill Sans MT", "Lato", system-ui, sans-serif }
 a { color: var(--peach) }
-nav { display: flex; gap: 1.3rem; align-items: center; flex-wrap: wrap; padding: .9rem 1.2rem; background: var(--violet) }
-nav a { color: var(--snow); text-decoration: none } nav a:first-child { margin-right: auto; display: flex; align-items: center; gap: .6rem; font-size: 1.4rem; font-weight: 800 } nav img { width: 36px }
+nav { display: flex; gap: .9rem; align-items: center; flex-wrap: wrap; padding: .9rem 1.2rem; background: var(--violet) }
+nav a { color: var(--snow); text-decoration: none } nav a:first-child { margin-right: auto; display: flex; align-items: center; gap: .6rem; font-size: 1.15rem; font-weight: 800 } nav img { width: 32px }
 .sky { background: linear-gradient(var(--violet), var(--plum) 40%, var(--rose) 70%, var(--peach)); text-align: center; padding-top: 2.6rem }
 .sky h1 { margin: 0 1rem .4rem } .sky p { margin: 0 auto; padding: 0 1.2rem; max-width: 34rem; text-shadow: 0 1px 8px rgba(50,40,80,.35) }
 .sky svg { display: block; width: 100%; height: auto; margin-top: 1rem }
